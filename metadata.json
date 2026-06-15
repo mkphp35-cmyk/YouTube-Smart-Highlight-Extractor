@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Highlight Extractor",
+  "description": "An advanced AI video analysis and highlight extraction system that identifies, summarizes, and structures the most valuable moments of any YouTube video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
